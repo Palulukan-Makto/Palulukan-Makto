@@ -1,4 +1,4 @@
-<p align="center"> this is a work in progress and probably will not be done until i decide to finish this.
+<p align="center"> this is a work in progress and probably will not be done until i decide to finish this,, whenever
 <p align="center"> tamtey or neteyam ^ . ^
 <p align="center">7teen. 4teen & below DNI, 20 & older DNI.
 <p align="center">he/her -- bigender, na'vi fictionkin
