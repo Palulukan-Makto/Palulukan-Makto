@@ -21,9 +21,7 @@
   
 
 
-<p align="right"><img width="200" height="215" alt="image" src="https://github.com/user-attachments/assets/8fbe0cf3-2002-4a53-904d-d42cb6b5d4cf" /> I don't share my socials, sorry. I'm very private & the most you'll get from me is my name. Please don't ask me where I'm from. I don't want to be involved with old friends either. Don't talk about me or my partner again.
 
-<img width="1200" height="540" alt="image" src="https://github.com/user-attachments/assets/66f733f2-5834-4bd5-a765-37d4f993fea6" />
 
 
   <p align="center">
